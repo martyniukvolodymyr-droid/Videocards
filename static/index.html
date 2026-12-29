@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+   <!-- Підключення стилів і скрипта -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Відеокарти Nvidia</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <!-- Шапка: назва, меню, кнопки меню й теми -->
+  <header>
+    <a class="logo" href="#top">Відеокарти Nvidia</a>
+     <button id="menu-btn" class="button" type="button">Меню</button>
+  <nav id="menu">
+    <a href="#about">Про відеокарти</a>
+    <a href="#catalog">Каталог моделей</a>
+    <a href="#contact">Зв’язок</a>
+    <a href="#my-list">Мій список</a>
+  </nav>
+  <button id="theme-btn" class="button" type="button">Світла тема</button>
+</header>
+  </header>
+<!-- Основний вміст сайту -->
+  <main id="top">
+     <!-- Про відеокарти: текст, кнопка «Дізнатися більше», картинка -->
+    <section id="about" class="about">
+  <div>
+    <h1>Про Відеокарти</h1>
+    <p>Відеокарта — це частина комп’ютера, призначена для генерації та обробки зображень з подальшим їх виведенням на екран.</p>
+    <button id="more-btn" class="button" type="button">Дізнатися більше</button>
+    <p id="more-text" hidden>Основні елементи відеокарти: графічний процесор, відеопам’ять, система охолодження та відеовиходи.</p>
+    <a class="button" href="#catalog">Переглянути каталог</a>
+  </div>
+      <img src="https://ipkey.com.ua/media/k2/items/cache/84dcf8a8cba0259cf11299c1eef358f9_XL.jpg" alt="Відеокарта в комп’ютері">
+    </section>
+  <!-- Каталог: три картки моделей -->
+    <section id="catalog">
+      <h2>Каталог моделей</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="https://www.alternate.de/p/600x600/0/7/ASUS_GeForce_RTX_5060_PRIME_OC_8GB__Grafikkarte@@100129570.jpg" alt="Відеокарта GeForce RTX 5060">
+          <h3>GeForce RTX 5060</h3>
+          <p class="memory">8 ГБ</p>
+          <p>відеокарта нижнього-середнього класу на архітектурі Blackwell (8 ГБ GDDR7, TDP 145 Вт), орієнтована на 1080p-геймінг і функції DLSS / Multi Frame Generation</p>
+          <a href="https://www.nvidia.com/" target="_blank" rel="noopener">Сайт NVIDIA</a>
+        </article>
+        <article class="card">
+          <img src="https://www.alternate.de/p/600x600/1/7/ASUS_GeForce_RTX_5070_PRIME_OC__Grafikkarte@@100117271_30.jpg" alt="Відеокарта GeForce RTX 5070">
+          <h3>GeForce RTX 5070</h3>
+          <p class="memory">12 ГБ</p>
+          <p>відеокарта середнього/вищого класу на архітектурі Blackwell (чип GB205), розрахована на геймінг у 1440p (WQHD) та ШІ-задачі з підтримкою DLSS (зокрема Multi Frame Generation).</p>
+          <a href="https://www.nvidia.com/" target="_blank" rel="noopener">Сайт NVIDIA</a>
+        </article>
+        <article class="card">
+          <img src="https://m.media-amazon.com/images/I/61iJKR2x1hL.jpg" alt="Відеокарта GeForce RTX 5090">
+          <h3>GeForce RTX 5090</h3>
+          <p class="memory">32 ГБ</p>
+          <p>Флагманська відеокарта на архітектурі NVIDIA Blackwell (чип GB202, 32 ГБ GDDR7, TDP 575 Вт). Орієнтована на ігри в 4K, складну 3D-графіку, монтаж відео та ресурсомісткі ШІ-задачі, підтримує DLSS і Multi Frame Generation.</p>
+          <a href="https://www.nvidia.com/" target="_blank" rel="noopener">Сайт NVIDIA</a>
+        </article>
+      </div>
+    </section>
+    
+    
+    <section id="my-list">
+  <h2>Мій список</h2>
+  <form id="add-form">
+    <label for="model">Назва моделі</label>
+    <input type="text" id="model" required>
+    <label for="memory">Пам’ять, ГБ</label>
+    <input type="number" id="memory" min="1" required>
+    <button class="button" type="submit">Додати</button>
+  </form>
+  <div id="model-list" class="cards"></div>
+</section>
+ 
+
+<!-- Зв’язок: форма та повідомлення про помилки -->
+    <section id="contact">
+      <h2>Зв’язок</h2>
+<form id="contact-form" action="/send" method="post" novalidate>
+  <label for="name">Ім’я</label>
+  <input type="text" id="name" name="name" required>
+  <span class="error" id="name-error"></span>
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required>
+  <span class="error" id="email-error"></span>
+  <label for="message">Повідомлення</label>
+  <textarea id="message" name="message" rows="5" required></textarea>
+  <span class="error" id="message-error"></span>
+  <button class="button" type="submit">Надіслати</button>
+  <p id="success"></p>
+</form>
+    </section>
+  </main>
+<!-- Контактні дані -->
+  <footer>
+    <p>Контактні дані</p>
+    <p>Email: <a href="mailto:martyniuk.volodymyr@e-u.edu.ua">martyniuk.volodymyr@e-u.edu.ua</a></p>
+  </footer>
+</body>
+</html>
